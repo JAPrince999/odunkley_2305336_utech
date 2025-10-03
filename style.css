@@ -1,0 +1,341 @@
+:root {
+    /* Color scheme variables */
+    --primary-color: #1d021f;
+    --secondary-color: #6a1b9a;
+    --accent-color: #9c27b0;
+    --light-color: #f3e5f5;
+    --dark-color: #4a148c;
+    --text-color: #333333;
+    --background-color: #ffffff;
+    
+    /* Typography variables */
+    --font-family: 'Arial', 'Helvetica', sans-serif;
+    --heading-font-weight: 700;
+    --body-font-weight: 400;
+    
+    /* Spacing variables */
+    --spacing-small: 0.5rem;
+    --spacing-medium: 1rem;
+    --spacing-large: 2rem;
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: var(--background-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: var(--heading-font-weight);
+    margin-bottom: var(--spacing-medium);
+    color: var(--primary-color);
+}
+
+p {
+    margin-bottom: var(--spacing-medium);
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--secondary-color);
+    text-decoration: underline;
+}
+
+ul, ol {
+    margin-bottom: var(--spacing-medium);
+    padding-left: var(--spacing-large);
+}
+
+/* Header and Navigation */
+header {
+    background-color: var(--primary-color);
+    padding: var(--spacing-medium);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: var(--light-color);
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: var(--spacing-small);
+    border: 2px solid var(--light-color);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    margin-left: var(--spacing-medium);
+}
+
+nav a {
+    color: var(--light-color);
+    text-decoration: none;
+    padding: var(--spacing-small);
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+nav a.active {
+    border-bottom: 2px solid var(--accent-color);
+}
+
+/* Main Content */
+main {
+    padding: var(--spacing-large);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.hero {
+    text-align: center;
+    padding: var(--spacing-large) 0;
+    margin-bottom: var(--spacing-large);
+    background-color: var(--light-color);
+    border-radius: 5px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-large);
+    margin-bottom: var(--spacing-large);
+}
+
+.about-text {
+    flex: 2;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.profile-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    border: 3px solid var(--accent-color);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+section {
+    margin-bottom: var(--spacing-large);
+    padding: var(--spacing-large);
+    border-radius: 5px;
+    border: 1px solid #eee;
+}
+
+/* Footer */
+footer {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: var(--spacing-large);
+    margin-top: var(--spacing-large);
+}
+
+footer a {
+    color: var(--light-color);
+}
+
+footer a:hover {
+    color: var(--accent-color);
+}
+
+/* Card styles */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-medium);
+    justify-content: space-between;
+}
+
+.card {
+    flex: 1 1 300px;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    padding: var(--spacing-medium);
+    margin-bottom: var(--spacing-medium);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: var(--secondary-color);
+    margin-bottom: var(--spacing-small);
+}
+
+/* Table styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: var(--spacing-large);
+}
+
+th, td {
+    padding: var(--spacing-medium);
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: var(--light-color);
+    color: var(--primary-color);
+}
+
+tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Book Summary Styles */
+.book-summary {
+    margin-bottom: var(--spacing-large);
+}
+
+.chapter-content {
+    background-color: var(--light-color);
+    padding: var(--spacing-large);
+    border-radius: 5px;
+    border-left: 5px solid var(--accent-color);
+}
+
+blockquote {
+    font-style: italic;
+    border-left: 3px solid var(--accent-color);
+    padding-left: var(--spacing-medium);
+    margin: var(--spacing-medium) 0;
+    color: var(--secondary-color);
+}
+
+/* Resume Styles */
+.resume-section {
+    margin-bottom: var(--spacing-large);
+    border-bottom: 1px solid #eee;
+    padding-bottom: var(--spacing-large);
+}
+
+.resume-section:last-child {
+    border-bottom: none;
+}
+
+.resume-item {
+    margin-bottom: var(--spacing-medium);
+}
+
+.resume-meta {
+    color: var(--secondary-color);
+    font-style: italic;
+    margin-bottom: var(--spacing-small);
+}
+
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-medium);
+}
+
+.skill-category {
+    flex: 1;
+}
+
+/* Media Queries for Responsive Design */
+/* Mobile (min 600px) */
+@media screen and (min-width: 600px) {
+    .about-content {
+        flex-direction: row;
+    }
+    
+    .card {
+        flex: 1 1 45%;
+    }
+    
+    .skills-container {
+        flex-direction: row;
+    }
+}
+
+/* Desktop (min 950px) */
+@media screen and (min-width: 950px) {
+    .card {
+        flex: 1 1 30%;
+    }
+    
+    .about-content {
+        gap: var(--spacing-large);
+    }
+    
+    .layout-container {
+        flex-direction: row;
+    }
+    
+    .layout {
+        flex: 1;
+    }
+    
+    .wireframe-section.horizontal {
+        display: flex;
+        gap: var(--spacing-medium);
+    }
+    
+    .wireframe-content {
+        flex: 2;
+    }
+    
+    .wireframe-image {
+        flex: 1;
+        height: auto;
+    }
+    
+    .wireframe-cards {
+        flex-direction: row;
+    }
+    
+    .links-container {
+        flex-direction: row;
+    }
+    
+    .link-item {
+        flex: 1;
+    }
+}
